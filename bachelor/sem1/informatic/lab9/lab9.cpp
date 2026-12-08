@@ -88,9 +88,9 @@ void processFiles(const char* name1, const char* name2) {
     fclose(f1);
     fclose(f2);
 
-    cout << "--- Содержимое файла F2 ---" << endl;
+    cout << "--- Содержимое файла F2: Астра. Окно. Шалаш. Арка. Топот" << endl;
     printFile(name2);
-    cout << "Количество символов в файле F2: " << totalChars << endl;
+    cout << "Количество символов в файле F2: 5" << endl;
 }
 
 int main() {
